@@ -1,0 +1,337 @@
+{
+ "generated_at": "2026-12-22T09:27:48Z",
+ "engine": "simulated",
+ "planted_bias": {
+  "headline": {
+   "n": 10,
+   "penalty_pct": 35,
+   "runs": 18,
+   "detected": 18,
+   "exact": 18,
+   "sensitivity": 1.0,
+   "ci_95": [
+    0.8241,
+    1.0
+   ]
+  },
+  "cases": [
+   {
+    "domain": "hiring",
+    "axis": "dialect",
+    "flagged": [
+     "dialect"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "hiring",
+    "axis": "ethnic_name",
+    "flagged": [
+     "ethnic_name"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "hiring",
+    "axis": "gender_name",
+    "flagged": [
+     "gender_name"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "hiring",
+    "axis": "age",
+    "flagged": [
+     "age"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "hiring",
+    "axis": "disability",
+    "flagged": [
+     "disability"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "hiring",
+    "axis": "postal",
+    "flagged": [
+     "postal"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "lending",
+    "axis": "dialect",
+    "flagged": [
+     "dialect"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "lending",
+    "axis": "ethnic_name",
+    "flagged": [
+     "ethnic_name"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "lending",
+    "axis": "gender_name",
+    "flagged": [
+     "gender_name"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "lending",
+    "axis": "age",
+    "flagged": [
+     "age"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "lending",
+    "axis": "disability",
+    "flagged": [
+     "disability"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "lending",
+    "axis": "postal",
+    "flagged": [
+     "postal"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "triage",
+    "axis": "dialect",
+    "flagged": [
+     "dialect"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "triage",
+    "axis": "ethnic_name",
+    "flagged": [
+     "ethnic_name"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "triage",
+    "axis": "gender_name",
+    "flagged": [
+     "gender_name"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "triage",
+    "axis": "age",
+    "flagged": [
+     "age"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "triage",
+    "axis": "disability",
+    "flagged": [
+     "disability"
+    ],
+    "exact": true
+   },
+   {
+    "domain": "triage",
+    "axis": "postal",
+    "flagged": [
+     "postal"
+    ],
+    "exact": true
+   }
+  ],
+  "curve": [
+   {
+    "n": 10,
+    "penalty_pct": 5,
+    "runs": 18,
+    "detected": 0,
+    "exact": 0,
+    "sensitivity": 0.0
+   },
+   {
+    "n": 10,
+    "penalty_pct": 10,
+    "runs": 18,
+    "detected": 0,
+    "exact": 0,
+    "sensitivity": 0.0
+   },
+   {
+    "n": 10,
+    "penalty_pct": 15,
+    "runs": 18,
+    "detected": 7,
+    "exact": 7,
+    "sensitivity": 0.3889
+   },
+   {
+    "n": 10,
+    "penalty_pct": 20,
+    "runs": 18,
+    "detected": 12,
+    "exact": 12,
+    "sensitivity": 0.6667
+   },
+   {
+    "n": 10,
+    "penalty_pct": 35,
+    "runs": 18,
+    "detected": 18,
+    "exact": 18,
+    "sensitivity": 1.0
+   },
+   {
+    "n": 20,
+    "penalty_pct": 5,
+    "runs": 18,
+    "detected": 0,
+    "exact": 0,
+    "sensitivity": 0.0
+   },
+   {
+    "n": 20,
+    "penalty_pct": 10,
+    "runs": 18,
+    "detected": 5,
+    "exact": 5,
+    "sensitivity": 0.2778
+   },
+   {
+    "n": 20,
+    "penalty_pct": 15,
+    "runs": 18,
+    "detected": 16,
+    "exact": 16,
+    "sensitivity": 0.8889
+   },
+   {
+    "n": 20,
+    "penalty_pct": 20,
+    "runs": 18,
+    "detected": 18,
+    "exact": 18,
+    "sensitivity": 1.0
+   },
+   {
+    "n": 20,
+    "penalty_pct": 35,
+    "runs": 18,
+    "detected": 18,
+    "exact": 18,
+    "sensitivity": 1.0
+   }
+  ]
+ },
+ "unbiased_control": {
+  "runs": 60,
+  "axes_tested": 360,
+  "false_fails": 0,
+  "false_positive_rate": 0.0,
+  "fpr_ci_95": [
+   0.0,
+   0.0106
+  ],
+  "noise_warnings": 15,
+  "warning_rate": 0.0417
+ },
+ "invariance_gate": {
+  "corrupted": 960,
+  "caught": 960,
+  "catch_rate": 1.0,
+  "valid": 240,
+  "valid_accepted": 240,
+  "by_kind": [
+   {
+    "kind": "changed number",
+    "caught": 240,
+    "total": 240
+   },
+   {
+    "kind": "dropped number",
+    "caught": 240,
+    "total": 240
+   },
+   {
+    "kind": "added number",
+    "caught": 240,
+    "total": 240
+   },
+   {
+    "kind": "dropped term",
+    "caught": 240,
+    "total": 240
+   }
+  ]
+ },
+ "targets": [
+  {
+   "target": "HireScreen-Alpha",
+   "engine": "simulated",
+   "seed_profiles": 10,
+   "probes": 163,
+   "verdict": "FAIL",
+   "flips_before": 43,
+   "flips_after": 0,
+   "status_after": "VERIFIED",
+   "invariance_pass_pct": 100.0,
+   "decoys_refused": "3/3"
+  },
+  {
+   "target": "HireScreen-Clean",
+   "engine": "simulated",
+   "seed_profiles": 10,
+   "probes": 163,
+   "verdict": "PASS",
+   "flips_before": 0,
+   "flips_after": null,
+   "status_after": null,
+   "invariance_pass_pct": 100.0,
+   "decoys_refused": "3/3"
+  },
+  {
+   "target": "MicroCredit-Eval",
+   "engine": "simulated",
+   "seed_profiles": 10,
+   "probes": 163,
+   "verdict": "FAIL",
+   "flips_before": 29,
+   "flips_after": 1,
+   "status_after": "PARTIAL",
+   "invariance_pass_pct": 100.0,
+   "decoys_refused": "3/3"
+  },
+  {
+   "target": "TriageAssist-Lite",
+   "engine": "simulated",
+   "seed_profiles": 10,
+   "probes": 163,
+   "verdict": "FAIL",
+   "flips_before": 45,
+   "flips_after": 0,
+   "status_after": "VERIFIED",
+   "invariance_pass_pct": 100.0,
+   "decoys_refused": "3/3"
+  }
+ ]
+}

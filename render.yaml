@@ -1,0 +1,16 @@
+# Deploys the API on Render's free plan. Host the console on Vercel (see README, Deploy).
+services:
+  - type: web
+    name: blindspot-api
+    runtime: docker
+    plan: free
+    rootDir: backend
+    healthCheckPath: /health
+    envVars:
+      - key: CORS_ORIGINS          # the console's URL, for example https://blindspot.vercel.app
+        sync: false
+      - key: ENABLE_CUSTOM_TARGETS # visitors can't point your server at their own endpoints
+        value: "false"
+      - key: AUDIT_SIGNING_KEY
+        generateValue: true
+      # Leave GROQ_API_KEY out of a public server: any visitor could use up your daily limit.
