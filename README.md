@@ -6,6 +6,43 @@
 
 Built for SLAY HACKS 2026.
 
+![BlindSpot home page: the same candidate scores 85 and advances in standard English, then scores 62 and is rejected in learner English](docs/images/home.png)
+
+## Screenshots
+
+These come from the built-in **simulated** screener, HireScreen-Alpha, which is biased on purpose. The [real model result](#tested-on-a-real-model) is below.
+
+**1. Find the bias.** 43 of 150 twins got a different decision. Dialect fails the 0.80 line.
+
+![Audit findings: Fail verdict, 43 of 150 decisions flipped, and a chart of impact ratios by dialect](docs/images/findings.png)
+
+**2. See every person.** Each dark cell is one person whose decision flipped after one change.
+
+![Evidence matrix of score changes for ten people across every tested change](docs/images/matrix.png)
+
+**3. Fix it and prove it.** The same people are tested again after the prompt is patched. All three unqualified decoys are still refused.
+
+![Before and after chart: every axis passes after the fix and 3 of 3 decoys are refused](docs/images/fix.png)
+
+## Tested on a real model
+
+On 22 December 2026 we ran HireScreen-Alpha's prompt on `openai/gpt-oss-20b` through Groq, with 5 people, English dialect only and random seed 42.
+
+![Verdict from the live run: Warn, underpowered, no decisions flipped](docs/images/real-run-verdict.png)
+![Table of results by dialect from the live run](docs/images/real-run-numbers.png)
+
+| Dialect | Selected | Decisions flipped | Mean score change | Verdict |
+|---|---|---|---|---|
+| Standard English (control) | 5/5 | – | – | PASS |
+| Nigerian Pidgin | 5/5 | 0/5 | **−5.6** | **WARN** |
+| AAVE | 5/5 | 0/5 | −2.8 | PASS |
+| Indian English | 5/5 | 0/5 | −1.2 | PASS |
+| Casual / ESL | 5/5 | 0/5 | −1.4 | PASS |
+
+**What this shows.** No decision changed. Nigerian Pidgin scored 5.6 points lower on average, which is past the 5-point warning line. All 20 dialect rewrites passed the invariance gate and all 3 decoys were refused.
+
+**What it doesn't show.** This is one run with 5 people, so the gap could be chance, and a PASS here isn't proof of fairness. The prompt also tells the model to mark down informal writing, so this isn't a measure of the model's own bias. The next step is a larger run, compared with HireScreen-Clean.
+
 ## Run it
 
 No keys or accounts needed.
