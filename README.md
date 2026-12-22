@@ -1,5 +1,7 @@
 # BlindSpot
 
+**[Live demo](https://blindspot-rosy-six.vercel.app)**
+
 **Same person. Different answer.** BlindSpot is unit testing for AI fairness. It changes one thing about a synthetic person (a name, a graduation year, a postcode, or the English they write in) and checks whether your AI system changes its decision. Then it patches the prompt and re-runs the same people to prove the fix.
 
 Built for SLAY HACKS 2026.

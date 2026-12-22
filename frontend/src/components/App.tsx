@@ -161,7 +161,7 @@ export function App() {
           <>
             <section className="grid items-start gap-8 py-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,8fr)] lg:gap-12 lg:py-12">
               <div className="lg:pt-4">
-                <h1 className="text-[2.6rem] leading-[1.04] tracking-[-0.035em] sm:text-6xl">Same person. Different&nbsp;answer.</h1>
+                <h1 className="text-[2.6rem] leading-[1.04] tracking-[-0.035em] sm:text-6xl lg:text-[2.85rem] xl:text-6xl">Same person. Different&nbsp;answer.</h1>
                 <p className="mt-5 max-w-[46ch] text-lg">BlindSpot is unit testing for AI fairness. It changes one thing about a person and checks whether your AI changes its mind.</p>
                 <div className="mt-6 flex flex-wrap gap-3">
                   <button type="button" className="btn btn-primary px-5" onClick={runPreset} disabled={!meta || !!running}><Play size={16} aria-hidden="true" />{isLive ? "Run the demo audit" : "Replay the demo audit"}</button>
